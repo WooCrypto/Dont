@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes scan {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 400px; }
+}
+
+/* Red Stamp animation */
+@keyframes stampIn {
+  0% { transform: scale(3) rotate(-45deg); opacity: 0; }
+  45% { transform: scale(1) rotate(-8deg); opacity: 1; filter: drop-shadow(0 0 10px rgba(239, 68, 68, 0.8)); }
+  50% { transform: scale(1.1) rotate(-10deg); }
+  60% { transform: scale(1) rotate(-8deg); }
+  100% { transform: scale(1) rotate(-8deg); }
+}
+
+/* Glitch animation */
+@keyframes textGlitch {
+  0% { transform: translate(0) }
+  20% { transform: translate(-2px, 2px) }
+  40% { transform: translate(-2px, -2px) }
+  60% { transform: translate(2px, 2px) }
+  80% { transform: translate(2px, -2px) }
+  100% { transform: translate(0) }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Paper Hand Penitentiary",
+  "description": "Solana Anchor Token Vault \u0026 Metaplex NFT Rarity Tier Staking Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
